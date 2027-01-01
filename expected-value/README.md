@@ -21,3 +21,7 @@ This is a working notebook, not a verified reproduction of the final thesis scen
 3. Identify the exact code and inputs used for the submitted thesis, then compare the 12 selected scenarios with Table 4.1.
 
 The output filename was made generic for this repository. No thesis results should be inferred from the notebook until these checks have been completed.
+
+## Original calculation workbook
+
+`human_expectation_analysis_13_07.xlsx` contains 480 model-generated parameter combinations and expected-value calculations, including a fixed base rate of 0.3. It does not contain participant response columns. The workbook is preserved as an original output; its relationship to the final selected thesis scenarios and the criterion issue above still requires verification.
