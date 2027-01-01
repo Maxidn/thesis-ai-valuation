@@ -1,6 +1,6 @@
 # Expected-Value Calculations
 
-This folder contains `Simulation_code.ipynb`, a working notebook used to explore expected values in binary classification scenarios for the thesis. It combines outcome payoffs, a fixed base rate and a signal detection model of human performance.
+This folder contains `Expected value calculations.ipynb`, a working notebook used to explore expected values in binary classification scenarios for the thesis. It combines outcome payoffs, a fixed base rate and a signal detection model of human performance.
 
 ## What the notebook does
 
