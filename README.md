@@ -7,9 +7,10 @@ This public repository contains working analysis code for a thesis on human valu
 - `expected-value/`: original expected-value notebook and verification notes.
 - `analysis/`: R scripts for grouped analyses, sensitivity, mixed models, attitudes and response times.
 - `figures/`: plotting code.
+- `data/`: limited de-identified scenario response values without participant linkage.
 - `docs/`: documentation and variable definitions.
 - `checks/`: comparisons against the submitted thesis.
 
 ## Reproducibility and privacy
 
-Verify scenario calculations against Table 4.1 and compare analysis outputs against Chapter 5 before treating results as reproduced. Scripts require authorized local inputs and may contain exploratory or superseded models. Personal paths have been replaced where identified. Raw and cleaned responses, participant identifiers, fitted objects and notebook outputs are not included.
+Verify scenario calculations against Table 4.1 and compare analysis outputs against Chapter 5 before treating results as reproduced. Scripts require authorized local inputs and may contain exploratory or superseded models. Personal paths have been replaced where identified. The data folder contains only the three response values per scenario in shuffled order. Participant identifiers, other individual-level fields, fitted objects and notebook outputs are not included. Removing identifiers does not guarantee anonymity.
