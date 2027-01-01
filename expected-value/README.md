@@ -24,4 +24,4 @@ The output filename was made generic for this repository. No thesis results shou
 
 ## Original calculation workbook
 
-`human_expectation_analysis_13_07.xlsx` contains 480 model-generated parameter combinations and expected-value calculations, including a fixed base rate of 0.3. It does not contain participant response columns. The workbook is preserved as an original output; its relationship to the final selected thesis scenarios and the criterion issue above still requires verification.
+`expected_value_calculation_results.xlsx` contains 480 model-generated parameter combinations and expected-value calculations, including a fixed base rate of 0.3. It does not contain participant response columns. The workbook is preserved as an original output; its relationship to the final selected thesis scenarios and the criterion issue above still requires verification.
