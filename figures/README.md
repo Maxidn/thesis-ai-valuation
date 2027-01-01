@@ -1,3 +1,5 @@
 # Figures
 
-The author will add the figures after review. Use the thesis figure number and a descriptive filename. Check labels, filters and units against Chapter 5. Keep participant records and identifying metadata out of exports.
+`violin_plots_thesis.R` creates response-distribution plots from a locally supplied cleaned scenario dataset. Personal absolute paths have been replaced with relative paths. Generated plots and participant data are not included here.
+
+Verify the input and output locations, dependencies and sample filters before running the script.
