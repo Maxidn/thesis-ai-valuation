@@ -17,8 +17,6 @@ This repository contains materials from a master's thesis on how people value hu
 | [analysis/](analysis/) | R scripts for grouped analyses, sensitivity, mixed models, pre-task attitudes and response times. |
 | [figures/](figures/) | Selected numbered thesis figures and an R plotting script. |
 | [data/](data/) | A limited, de-identified file containing the three response values per scenario. |
-| [docs/](docs/) | Placeholder for documentation needed for reproduction. |
-| [checks/](checks/) | Placeholder for comparisons between the code and the submitted thesis. |
 
 The folder README files describe the available materials and their requirements in more detail.
 
