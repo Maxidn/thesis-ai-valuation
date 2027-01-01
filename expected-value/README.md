@@ -1,11 +1,23 @@
-# Expected value
+# Expected-Value Calculations
 
-`Simulation_code.ipynb` is the original local notebook for calculating scenario expected values. Saved notebook outputs and execution counts have been removed; the code has not been changed or validated.
+This folder contains `Simulation_code.ipynb`, a working notebook used to explore expected values in binary classification scenarios for the thesis. It combines outcome payoffs, a fixed base rate and a signal detection model of human performance.
 
-## Verification required
+## What the notebook does
 
-- Compare the notebook's criterion calculation with the thesis: the function returns beta, but the later calculation appears to use that value as ln(beta). Check which original code produced the thesis results before changing or interpreting it.
-- The notebook varies one payoff at a time and uses Python `arange`, which excludes its stop value. Check the parameter grid and selected scenarios against the submitted thesis.
-- Reproduce the 12 scenarios in Table 4.1 before treating this notebook as a verified replication. Confirm the input values, output labels and software versions.
+- Calculates an optimal decision criterion and conditional classification probabilities.
+- Computes expected values for ideal, non-ideal, guessing and modeled human performance, together with predictive values.
+- Varies selected payoff parameters and human sensitivity, then exports the results to `expected_value_results.xlsx` in the current working directory.
 
-Keep participant responses, identifiers, notebook outputs and local paths outside the public repository.
+## Requirements and use
+
+Run the cells in order in Jupyter Notebook or JupyterLab. The notebook imports NumPy, SciPy, pandas, Matplotlib and seaborn. An Excel-writing engine such as `openpyxl` is also needed for the export. The saved notebook outputs were removed from the repository.
+
+## Verification status
+
+This is a working notebook, not a verified reproduction of the final thesis scenarios. Before interpreting or modifying results:
+
+1. Check the decision criterion calculation. The function returns beta, but a later function appears to use that value as ln(beta), as defined in the thesis.
+2. Check the payoff and sensitivity ranges. The notebook varies one payoff at a time and `numpy.arange` excludes its stop value.
+3. Identify the exact code and inputs used for the submitted thesis, then compare the 12 selected scenarios with Table 4.1.
+
+The output filename was made generic for this repository. No thesis results should be inferred from the notebook until these checks have been completed.
